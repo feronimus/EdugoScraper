@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<PublishSingleFile>true</PublishSingleFile>
+		<SelfContained>true</SelfContained>
+		<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+		<InvariantGlobalization>true</InvariantGlobalization>
+		<DebugType>portable</DebugType>
+		<PublishTrimmed>false</PublishTrimmed>
+		<EnableTrimAnalyzer>false</EnableTrimAnalyzer>
+		<PublishReadyToRun>false</PublishReadyToRun>
+		<PublishAot>false</PublishAot>
+		<ApplicationIcon>Edugo.ico</ApplicationIcon>
+	</PropertyGroup>
+	<ItemGroup>
+	  <None Remove="Edugo.ico" />
+	</ItemGroup>
+	<ItemGroup>
+	  <Content Include="Edugo.ico">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </Content>
+	</ItemGroup>
+	<ItemGroup>
+		<RuntimeHostConfigurationOption Include="System.Text.Json.JsonSerializer.IsReflectionEnabledByDefault" Value="true" />
+		<PackageReference Include="ClosedXML" Version="0.105.0" />
+		<PackageReference Include="Microsoft.Playwright" Version="1.47.2" />
+		<PackageReference Include="CsvHelper" Version="30.0.1" />
+		<PackageReference Include="System.Text.Json" Version="8.0.4" />
+		<PackageReference Include="Spectre.Console" Version="0.49.1" />
+		<PackageReference Include="DocumentFormat.OpenXml" Version="3.1.1" />
+		<PackageReference Include="Spectre.Console.ImageSharp" Version="0.49.1" />
+	</ItemGroup>
+</Project>
